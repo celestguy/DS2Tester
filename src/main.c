@@ -11,6 +11,12 @@ static char padBuf[256] __attribute__((aligned(64)));
 
 #define BLACK GS_SETREG_RGBAQ(0x00,0x00,0x00,0x00,0x00)
 
+/** TODO:
+ *   - Get loading location
+ *   - Add a tile manager
+ *   - Select the pad
+ */
+
 GSTEXTURE layoutTexture;
 GSTEXTURE upTexture;
 GSTEXTURE rightTexture;
@@ -114,7 +120,8 @@ int main(void) {
         createPadSprite(4, 0, &side2Texture, PAD_L2),
         createPadSprite(145, 0, &side2Texture, PAD_R2),
         createPadSprite(37, 109, &joyPressedTexture, PAD_L3),
-        createPadSprite(108, 109, &joyPressedTexture, PAD_R3)
+        createPadSprite(108, 109, &joyPressedTexture, PAD_R3),
+        createPadSprite(108, 109, &joyPressedTexture, PAD_TYPE_ANALOG)
     };
 
     int exit = 0;
