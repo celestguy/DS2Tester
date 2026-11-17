@@ -1,0 +1,3 @@
+[submodule "ps2dev"]
+	path = ps2dev
+	url = https://github.com/ps2dev/ps2dev.git
